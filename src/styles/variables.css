@@ -1,0 +1,118 @@
+/* SketchPile CAD Design Tokens
+ * Signal Modernism / Neo-Brutalist Design System
+ * Sharp edges, high contrast, industrial typography
+ */
+
+:root {
+  /* Background Colors */
+  --sp-bg-primary: #0a0a0a;
+  --sp-bg-secondary: #141414;
+  --sp-bg-surface: #1e1e1e;
+  --sp-bg-elevated: #282828;
+  --sp-bg-hover: #333333;
+  --sp-bg-active: #3d3d3d;
+
+  /* Border Colors */
+  --sp-border: #3a3a3a;
+  --sp-border-light: #2a2a2a;
+  --sp-border-focus: #00ff88;
+  --sp-border-error: #ff4444;
+  --sp-border-warning: #ffaa00;
+
+  /* Accent Colors */
+  --sp-accent: #00ff88;
+  --sp-accent-dim: #00cc6a;
+  --sp-accent-bright: #33ffaa;
+  --sp-accent-bg: rgba(0, 255, 136, 0.1);
+
+  /* Status Colors */
+  --sp-warning: #ffaa00;
+  --sp-warning-dim: #cc8800;
+  --sp-error: #ff4444;
+  --sp-error-dim: #cc3333;
+  --sp-success: #00ff88;
+  --sp-info: #4488ff;
+
+  /* Text Colors */
+  --sp-text: #ffffff;
+  --sp-text-secondary: #888888;
+  --sp-text-muted: #555555;
+  --sp-text-inverse: #0a0a0a;
+
+  /* Typography */
+  --sp-font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  --sp-font-sans: 'Inter', -apple-system, system-ui, sans-serif;
+  --sp-font-size-xs: 10px;
+  --sp-font-size-sm: 12px;
+  --sp-font-size-base: 14px;
+  --sp-font-size-lg: 16px;
+  --sp-font-size-xl: 20px;
+  --sp-font-size-2xl: 24px;
+  --sp-font-weight-normal: 400;
+  --sp-font-weight-medium: 500;
+  --sp-font-weight-bold: 700;
+  --sp-line-height: 1.5;
+  --sp-line-height-tight: 1.25;
+
+  /* Spacing */
+  --sp-space-1: 4px;
+  --sp-space-2: 8px;
+  --sp-space-3: 12px;
+  --sp-space-4: 16px;
+  --sp-space-5: 20px;
+  --sp-space-6: 24px;
+  --sp-space-8: 32px;
+  --sp-space-10: 40px;
+
+  /* Border & Shadow */
+  --sp-border-width: 2px;
+  --sp-border-width-thin: 1px;
+  --sp-border-radius: 0px;
+  --sp-shadow-offset: 4px;
+  --sp-shadow: 4px 4px 0 var(--sp-bg-primary);
+  --sp-shadow-sm: 2px 2px 0 var(--sp-bg-primary);
+  --sp-shadow-lg: 6px 6px 0 var(--sp-bg-primary);
+  --sp-shadow-accent: 4px 4px 0 var(--sp-accent-dim);
+
+  /* Layout */
+  --sp-panel-width: 280px;
+  --sp-toolbar-height: 48px;
+  --sp-header-height: 40px;
+  --sp-footer-height: 28px;
+
+  /* Animation */
+  --sp-transition-fast: 100ms ease;
+  --sp-transition-base: 150ms ease;
+  --sp-transition-slow: 250ms ease;
+
+  /* Z-Index Scale */
+  --sp-z-base: 0;
+  --sp-z-dropdown: 100;
+  --sp-z-sticky: 200;
+  --sp-z-overlay: 300;
+  --sp-z-modal: 400;
+  --sp-z-popover: 500;
+  --sp-z-tooltip: 600;
+
+  /* Viewport Grid Colors */
+  --sp-grid-major: #333333;
+  --sp-grid-minor: #1a1a1a;
+  --sp-axis-x: #ff4444;
+  --sp-axis-y: #44ff44;
+  --sp-axis-z: #4444ff;
+
+  /* Selection Colors */
+  --sp-selection-face: rgba(0, 255, 136, 0.3);
+  --sp-selection-edge: #00ff88;
+  --sp-selection-vertex: #ffff00;
+  --sp-hover-face: rgba(0, 255, 136, 0.15);
+  --sp-hover-edge: rgba(0, 255, 136, 0.5);
+
+  /* Sketch Colors */
+  --sp-sketch-geometry: #ffffff;
+  --sp-sketch-construction: #888888;
+  --sp-sketch-constrained: #00ff88;
+  --sp-sketch-underconstrained: #ffaa00;
+  --sp-sketch-overconstrained: #ff4444;
+  --sp-sketch-selected: #00aaff;
+}

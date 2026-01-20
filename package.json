@@ -1,0 +1,45 @@
+{
+  "name": "sketchpile-cad",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Open-source, modular, performant parametric CAD application",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "build:lib": "vue-tsc -b && vite build --config vite.config.lib.ts",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .vue,.ts,.tsx --fix",
+    "format": "prettier --write src/",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@tarikjabiri/dxf": "^2.8.9",
+    "comlink": "^4.4.2",
+    "immer": "^10.1.1",
+    "lucide-vue-next": "^0.562.0",
+    "opencascade.js": "^2.0.0-beta.52e0c13",
+    "pinia": "^3.0.2",
+    "replicad": "^0.20.2",
+    "three": "^0.176.0",
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@types/node": "^24.10.1",
+    "@types/three": "^0.176.0",
+    "@typescript-eslint/eslint-plugin": "^8.33.0",
+    "@typescript-eslint/parser": "^8.33.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "eslint": "^9.27.0",
+    "eslint-plugin-vue": "^10.1.0",
+    "globals": "^17.0.0",
+    "prettier": "^3.5.3",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.53.1",
+    "vite": "^7.2.4",
+    "vite-plugin-comlink": "^5.1.0",
+    "vue-tsc": "^3.1.4"
+  }
+}
